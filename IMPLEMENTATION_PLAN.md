@@ -1,4 +1,6 @@
-# Build guide
+# Original implementation plan
+
+The scaffold notes below are historical. Use the root package and commands in [README.md](README.md) for this implementation. The offline fallback is active.
 ## Phase 1: scaffold
 ```bash
 mkdir webguard

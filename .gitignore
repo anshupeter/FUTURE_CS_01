@@ -7,3 +7,5 @@ data/
 *.sqlite*
 evidence/private/
 *.log
+
+report/private/

@@ -1,1 +1,18 @@
-﻿{"status":200,"html":true,"headers":{"Content-Security-Policy-Report-Only":"default-src 'self'","Server":"Synthetic/1.2","Authorization":"secret"},"cookies":[{"flags":"id=secret; Secure","session":true,"needsJS":false},{"flags":"other=secret; SameSite=Lax; HttpOnly","session":false,"needsJS":false}],"tls":{"verified":true,"expires":"2025-01-01T00:00:00Z"}}
+﻿{
+  "status": 200,
+  "html": true,
+  "headers": {
+    "Content-Security-Policy-Report-Only": "default-src 'self'",
+    "Server": "Synthetic/1.2",
+    "Authorization": "secret"
+  },
+  "cookies": [
+    { "flags": "id=secret; Secure", "session": true, "needsJS": false },
+    {
+      "flags": "other=secret; SameSite=Lax; HttpOnly",
+      "session": false,
+      "needsJS": false
+    }
+  ],
+  "tls": { "verified": true, "expires": "2025-01-01T00:00:00Z" }
+}

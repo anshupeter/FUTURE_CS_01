@@ -1,16 +1,20 @@
-# Submission checklist
-Public GitHub repository: README, report/Vulnerability-Assessment.pdf, evidence/public/ redacted artifacts, optional source and docs. Keep .env, database, private evidence, node_modules and builds ignored. Review screenshots and git history for secrets; do not publish client weaknesses without permission. Use owned demo or approved disclosure target.
-```bash
-git init
-git add .
-git diff --cached --stat
-git diff --cached
-git commit -m "Add read-only website assessment project"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-Create the repository on GitHub first; inspect binary artifacts separately before committing.
-## LinkedIn draft (after completion)
-I completed Cyber Security Task 1 (2026) with Future Interns, developing WebGuard, a read-only website vulnerability assessment workflow. I reviewed authorized public-facing configuration, documented evidence, classified verified risks and prepared business-friendly remediation recommendations. [Add actual outcome and approved demo/client context.] The dashboard organizes evidence and review status to simplify reporting. GitHub: [URL]. #FutureInterns #CyberSecurity #VulnerabilityAssessment #OWASP
-Do not imply an agency client if none exists; say self-directed demo. Share only approved redacted screenshots.
+# Future Interns · Cyber Security Task 1
+
+Anshu Peter · FUTURE_CS_01 · 20 December 2026
+
+## Submission files
+
+- [Redacted assessment PDF](report/Vulnerability-Assessment.pdf) and [printable source](report/Vulnerability-Assessment.html)
+- [Executive PDF](report/WebGuard-Executive.pdf) rendered locally from the four-page Canva text with the observation-time label clarified
+- [Sanitized evidence register](evidence/public/README.md)
+- [Installation, scope and testing](README.md)
+- [LinkedIn copy](LINKEDIN.md)
+
+## Before publishing
+
+1. Review the redacted PDF and confirm the owner approves the public details. The GitHub account and author name can still identify the project owner.
+2. Review the Git diff and history. Keep the database, private report, source evidence, credentials and local authorization record out of Git.
+3. Run `npm test`, `npm run build` and `npm run smoke`. Confirm the screenshots show only synthetic practice data.
+4. After publishing the reviewed changes to [FUTURE_CS_01](https://github.com/anshupeter/FUTURE_CS_01), open the report link in a signed-out browser before posting the LinkedIn copy.
+
+The site owner provided the observations. The assessment covered a single HTTPS homepage response. No active testing, authenticated assessment or third-party scanning was performed.

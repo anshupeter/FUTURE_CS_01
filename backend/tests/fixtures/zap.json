@@ -1,1 +1,15 @@
-﻿{"site":[{"@name":"https://shop.test","alerts":[{"pluginid":"10038","riskcode":"2","alert":"<script>secret</script>","instances":[{"uri":"https://shop.test/","evidence":"secret"}]}]}]}
+﻿{
+  "site": [
+    {
+      "@name": "https://shop.test",
+      "alerts": [
+        {
+          "pluginid": "10038",
+          "riskcode": "2",
+          "alert": "<script>secret</script>",
+          "instances": [{ "uri": "https://shop.test/", "evidence": "secret" }]
+        }
+      ]
+    }
+  ]
+}

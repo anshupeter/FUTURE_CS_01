@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "webguard",
   "version": "1.0.0",
   "private": true,
@@ -10,7 +10,7 @@
     "build": "tsc && vite build",
     "dev": "npm run build && npm start",
     "start": "node --env-file-if-exists=.env dist/backend/src/index.js",
-    "test": "vitest run backend/tests/rules.test.ts",
+    "test": "vitest run",
     "test:integration": "vitest run backend/tests/api.test.ts",
     "smoke": "node backend/tests/browser.mjs"
   },
