@@ -1,0 +1,2 @@
+# Instructions for coding agents
+Read PRD, ARCHITECTURE, RULES, API, DATABASE, DESIGN, TESTING and TASKS before coding. Build offline-first in small phases. Do not execute scans against real targets, enable crawling, write exploit modules or bypass safety guards. Use synthetic fixtures. Implement tests and update TASKS/MEMORY with actual results. Do not invent audit findings. Preserve local-only binding, redaction and permission gate. If live checks cannot be safely implemented, leave them disabled and document manual evidence workflow.

@@ -1,0 +1,4 @@
+# Canva report layout
+Create A4 portrait report with navy headings, white background, subtle teal accents, consistent margins and severity labels. Suggested 8–10 pages: cover; executive summary; scope and ethics; methodology/tools; risk overview; individual findings (repeat as needed); remediation roadmap; limitations; evidence appendix. Use actual reviewed data only. Include readable evidence crops with captions and redactions; avoid confidential information. Export PDF and verify text, links, page breaks and count consistency. Place PDF in report/.
+## Canva brief
+Design a professional business-facing website vulnerability assessment report titled WebGuard — Future Interns Cyber Security Task 1 (2026), with placeholder fields for authorized target, date, verified findings, evidence and remediation. Use clean A4 typography, risk legend, page numbers and restrained security visuals. Do not fabricate findings or counts.

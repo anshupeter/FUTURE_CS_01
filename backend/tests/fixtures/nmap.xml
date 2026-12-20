@@ -1,0 +1,1 @@
+﻿<nmaprun><host><hostnames><hostname name="shop.test"/></hostnames><ports><port protocol="tcp" portid="443"><state state="open"/><service banner="secret"/></port></ports></host></nmaprun>
